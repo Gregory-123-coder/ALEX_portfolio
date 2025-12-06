@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alex Styles — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Alex Styles</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about" data-tooltip="About Alex">About</a></li>
+          <li><a href="#portfolio" data-tooltip="View projects">Portfolio</a></li>
+          <li><a href="#contact" data-tooltip="Get in touch">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Alex Styles — Graphic Designer</h1>
+          <p class="lede">Crafting visual stories through brand identity, print, and digital design.</p>
+          <a class="btn-primary" href="#portfolio">See Work</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="chip">Branding • Illustration • UI</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <p>
+          I'm Alex — a graphic designer focused on clean, timeless designs that help brands communicate clearly.
+          I work across identity systems, editorial, and digital experiences.
+        </p>
+        <ul class="skills">
+          <li>Brand Identity</li>
+          <li>Illustration</li>
+          <li>UI/UX Fundamentals</li>
+          <li>Print Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+      <h2>Portfolio</h2>
+      <div class="portfolio-grid" aria-live="polite">
+        <article class="project" data-title="Reborn Coffee — Branding" data-desc="Full identity system for Reborn Coffee including packaging and web mockups." tabindex="0">
+          <img src="https://picsum.photos/600/400?random=1" alt="Reborn Coffee project thumbnail">
+          <div class="project-meta">
+            <h3>Reborn Coffee</h3>
+            <p>Branding</p>
+          </div>
+        </article>
+
+        <article class="project" data-title="Atlas Magazine — Editorial" data-desc="Cover and internal layout design for Atlas Magazine's autumn issue." tabindex="0">
+          <img src="https://picsum.photos/600/400?random=2" alt="Atlas Magazine project thumbnail">
+          <div class="project-meta">
+            <h3>Atlas Magazine</h3>
+            <p>Editorial</p>
+          </div>
+        </article>
+
+        <article class="project" data-title="Nook App — UI Concept" data-desc="Mobile app concept exploring minimalist UI for home organization." tabindex="0">
+          <img src="https://picsum.photos/600/400?random=3" alt="Nook App project thumbnail">
+          <div class="project-meta">
+            <h3>Nook App</h3>
+            <p>UI Concept</p>
+          </div>
+        </article>
+
+        <article class="project" data-title="Vera Packaging" data-desc="Sustainable packaging concept and dielines for Vera skincare." tabindex="0">
+          <img src="https://picsum.photos/600/400?random=4" alt="Vera Packaging project thumbnail">
+          <div class="project-meta">
+            <h3>Vera Packaging</h3>
+            <p>Packaging</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-row actions">
+          <button type="submit" class="btn-secondary">Send Message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Alex Styles — All rights reserved.</p>
+      <p class="social">Follow — <a href="#" aria-label="Instagram">IG</a> · <a href="#" aria-label="Behance">Behance</a></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <div class="modal-content">
+        <h3 class="modal-title"></h3>
+        <p class="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
